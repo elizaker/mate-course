@@ -1,0 +1,33 @@
+FUNDAMENTOS MATEMÁTICOS · PLATAFORMA COMPLETA CON GUÍA VISUAL
+
+Esta versión reemplaza el video de Conociendo el curso por una guía visual
+sobre la navegación de la plataforma actual.
+
+LA GUÍA INCLUYE
+- Un mapa ilustrado del menú y de la pantalla de inicio, que puede ampliarse.
+- Pasos para ingresar sus datos, abrir módulos y consultar su progreso.
+- Explicaciones de las lecciones, reflexiones, cuestionarios y tareas.
+- Una ruta visual para elegir las tres fechas y entregar el PDF por correo.
+- Una explicación del guardado local en el navegador.
+
+No contiene archivos de video ni inserciones de YouTube. Incluye todas las
+imágenes, documentos, logos, Jack y la librería local para generar el PDF.
+Los tres enlaces complementarios de Canva siguen necesitando Internet.
+
+PARA ABRIRLA
+Descomprima el ZIP y abra index.html dentro de plataforma-guia-visual.
+
+PARA ACTUALIZAR GITHUB PAGES
+1. Descomprima el ZIP y abra plataforma-guia-visual.
+2. En su repositorio, vaya a la carpeta donde ya está index.html.
+3. Elija Add file > Upload files.
+4. Arrastre TODO el contenido de plataforma-guia-visual: archivos sueltos
+   y carpetas assets, branding y vendor. Conserve las subcarpetas.
+5. Pulse Commit changes y espere a que termine la publicación.
+6. Recargue el sitio con Ctrl+F5.
+
+El paquete es completo y pesa menos de 25 MB. No necesita partes adicionales,
+servicios externos ni cambios en la configuración actual de GitHub Pages.
+
+Se conserva el avance si mantiene la misma dirección, dispositivo y perfil
+del navegador. No borre los datos del navegador al actualizar.
